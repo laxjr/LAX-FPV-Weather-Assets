@@ -6,6 +6,10 @@ Photos affichées par le widget météo LAX FPV Weather.
 |---|---|
 | fonds/00.jpg | Moab |
 | fonds/01.jpg | Fisher Towers |
+| fonds/02.jpg | Autres spots, aube |
+| fonds/03.jpg | Autres spots, journée |
+| fonds/04.jpg | Autres spots, soir |
+| fonds/05.jpg | Autres spots, nuit |
 | fonds/06.jpg | Potash Road |
 | fonds/07.jpg | Marlboro Point |
 | fonds/08.jpg | Geyser Pass |

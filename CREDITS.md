@@ -7,7 +7,16 @@ Les sources originales sont identifiées d’après les crédits du script Scrip
 
 ## Illustrations générées avec ChatGPT
 
-Les fichiers suivants ont été adaptés à partir de la planche « Six paysages majestueux de l’Utah » réalisée pour ce projet dans ChatGPT (OpenAI, GPT Image). Les métadonnées C2PA intégrées au PNG source indiquent ChatGPT et gpt-image. Il s’agit d’illustrations de lieux, sans garantie d’exactitude géographique.
+Les quatre fonds génériques ont été générés dans ChatGPT pour ce projet, selon la confirmation du créateur du widget. Ils illustrent différentes heures de la journée.
+
+| Image | Ambiance |
+|---|---|
+| fonds/02.jpg | Aube |
+| fonds/03.jpg | Journée |
+| fonds/04.jpg | Crépuscule |
+| fonds/05.jpg | Nuit |
+
+Les cinq fichiers suivants ont été adaptés à partir de la planche « Six paysages majestueux de l’Utah » réalisée pour ce projet dans ChatGPT (OpenAI, GPT Image). Les métadonnées C2PA intégrées au PNG source indiquent ChatGPT et gpt-image. Il s’agit d’illustrations de lieux, sans garantie d’exactitude géographique.
 
 | Image | Paysage évoqué |
 |---|---|
